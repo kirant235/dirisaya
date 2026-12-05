@@ -1,0 +1,558 @@
+/* =================================
+   GENERAL PAGE DESIGN
+================================= */
+
+body {
+    margin: 0;
+    padding: 30px 20px;
+    font-family: Georgia, 'Times New Roman', serif;
+
+    /* Floral Background */
+    background-color: #FFFACD;
+    background-image: url("background.svg");
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Main Page Container */
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Page Title */
+
+h1 {
+    text-align: center;
+    color: #704214;
+    font-size: 42px;
+    margin: 35px;
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+/* Decorative Divider */
+
+.decoration {
+    text-align: center;
+    color: #E8B94F;
+    font-size: 25px;
+    margin-top: -20px;
+    margin-bottom: 30px;
+}
+
+/* =================================
+   NAVIGATION MENU
+================================= */
+
+nav {
+    background-color: #FFFDF5;
+    border: 2px solid #F5D477;
+    border-radius: 40px;
+    padding: 15px;
+    text-align: center;
+    margin-bottom: 35px;
+    box-shadow: 0 4px 8px #E6D5A5;
+}
+
+nav a {
+    text-decoration: none;
+    color: #654321;
+    font-size: 17px;
+    font-weight: bold;
+    padding: 12px 20px;
+    margin: 0 8px;
+    border-radius: 25px;
+    display: inline-block;
+}
+
+nav a:hover,
+nav a.active {
+    background-color: #FFF68A;
+}
+
+/* =================================
+   GENERAL CONTENT BOXES
+================================= */
+
+.content {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+
+    background-color: #FFFDF5;
+    border: 2px solid #F8DE91;
+    border-radius: 25px;
+
+    max-width: 1100px;
+    padding: 25px 35px;
+    margin: 25px auto 22px;
+
+    min-height: 190px;
+    box-shadow: 0 4px 8px #F1E2B5;
+}
+
+.content h2 {
+    color: #805321;
+    font-size: 29px;
+    border-bottom: 3px solid #F5D477;
+    padding-bottom: 8px;
+    margin-top: 0;
+}
+
+.content p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 5px 0;
+}
+
+/* =================================
+   ILLUSTRATIONS AND DETAILS
+================================= */
+
+.illustration {
+    width: 170px;
+    height: 200px;
+    flex-shrink: 0;
+}
+
+.illustration svg {
+    width: 100%;
+    height: 100%;
+}
+
+.details {
+    flex: 1;
+    text-align: left;
+}
+
+/* =================================
+   ABOUT ME - PERSONAL INFORMATION
+================================= */
+
+.about-content {
+    display: grid;
+    grid-template-columns: 260px minmax(0, 1fr);
+    align-items: center;
+    gap: 30px;
+
+    background-color: #FFFDF5;
+    border: 2px solid #F8DE91;
+    border-radius: 25px;
+
+    padding: 25px 35px;
+    margin-bottom: 22px;
+    min-height: 230px;
+
+    box-shadow: 0 4px 8px #F1E2B5;
+}
+
+.about-content .illustration {
+    width: 100%;
+    max-width: 260px;
+    margin: auto;
+}
+
+.about-content .illustration svg {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.about-content .details h2 {
+    color: #805321;
+    font-size: 29px;
+    border-bottom: 3px solid #F5D477;
+    padding-bottom: 8px;
+    margin-top: 0;
+}
+
+.about-content .details p {
+    color: #654321;
+    font-size: 17px;
+    line-height: 1.7;
+    margin: 8px 0;
+}
+
+/* =================================
+   MY INTERESTS
+================================= */
+
+.interests-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.interests-content .details {
+    flex: 1;
+}
+
+.interests-content .illustration {
+    width: 160px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.interests-content .illustration svg {
+    width: 160px;
+    height: auto;
+}
+
+/* =================================
+   MY PERSONALITY
+================================= */
+
+.personality-content {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.personality-content .illustration {
+    width: 140px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.personality-content .illustration svg {
+    width: 130px;
+    height: auto;
+}
+
+.personality-content .details {
+    flex: 1;
+}
+
+/* =================================
+   CONTACT ME PAGE
+================================= */
+
+.contact-content {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+
+    padding: 35px 45px;
+    min-height: 320px;
+}
+
+/* Envelope Illustration */
+
+.contact-content .illustration {
+    width: 190px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact-content .illustration svg {
+    width: 155px;
+    height: auto;
+}
+
+/* Contact Information */
+
+.contact-content .details {
+    flex: 1;
+    max-width: 520px;
+
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+    margin: 0 auto;
+}
+
+.contact-content .details h2 {
+    margin-top: 0;
+    margin-bottom: 18px;
+}
+
+.contact-subtitle {
+    color: #B8863B;
+    font-weight: bold;
+}
+
+.email-area {
+    margin-top: 22px;
+}
+
+.email-address {
+    color: #805321;
+    font-weight: bold;
+    margin: 8px 0 15px;
+}
+
+.email-button {
+    display: inline-block;
+    background-color: #F5D477;
+    color: #654321;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px 22px;
+    border-radius: 25px;
+    border: 1px solid #D9B56D;
+}
+
+.email-button:hover {
+    background-color: #F8DE91;
+}
+
+.contact-message {
+    color: #805321;
+    text-align: center;
+    margin-top: 25px;
+    font-size: 15px;
+}
+
+/* Contact Dividers */
+
+.contact-divider {
+    border: none;
+    border-top: 1.5px solid #E8C77A;
+    width: 100%;
+    margin: 20px 0;
+}
+
+.sparkle-text {
+    color: #B8863B;
+    font-weight: bold;
+}
+
+/* =================================
+   LEAVE A MESSAGE SECTION
+================================= */
+
+.message-divider {
+    margin: 45px auto;
+    text-align: center;
+    color: #C58B50;
+    font-size: 20px;
+    letter-spacing: 4px;
+}
+
+.message-section {
+    max-width: 1100px;
+    width: auto;
+    margin: 35px auto;
+    padding: 35px;
+
+    background: rgba(255, 253, 245, 0.88);
+    border: 2px solid #F5D477;
+    border-radius: 25px;
+    outline: 1px dashed #D9B56D;
+    outline-offset: -10px;
+    box-shadow: 0 5px 15px rgba(128, 83, 33, 0.08);
+}
+
+/* Section Heading */
+
+.message-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.message-heading h2 {
+    color: #805321;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.message-heading p {
+    color: #805321;
+    font-size: 16px;
+}
+
+/* Form and Illustration */
+
+.message-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+}
+
+.message-illustration {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.message-illustration svg {
+    width: 100%;
+    max-width: 230px;
+    height: auto;
+}
+
+/* Form */
+
+.contact-form {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-form label {
+    color: #805321;
+    font-weight: bold;
+    font-size: 15px;
+    margin-top: 8px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 15px;
+    border: 1.5px solid #E6C58B;
+    border-radius: 12px;
+    background: #FFFDF5;
+    color: #654321;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    border-color: #C58B50;
+    box-shadow: 0 0 5px rgba(197, 139, 80, 0.2);
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 110px;
+}
+
+/* Send Button */
+
+.message-button {
+    align-self: center;
+    margin-top: 15px;
+    padding: 13px 35px;
+    border: 1px solid #D9B56D;
+    border-radius: 30px;
+    background: #F5D477;
+    color: #654321;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.message-button:hover {
+    background: #E8C36A;
+    transform: translateY(-2px);
+}
+
+.form-note {
+    text-align: center;
+    color: #805321;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+@media screen and (max-width: 650px) {
+
+    /* About Me */
+
+    .about-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .about-content .illustration {
+        max-width: 220px;
+    }
+
+    .about-content .details h2 {
+        font-size: 24px;
+    }
+
+    /* Interests */
+
+    .interests-content {
+        flex-direction: column;
+    }
+
+    /* Personality */
+
+    .personality-content {
+        flex-direction: column;
+    }
+
+    /* Contact */
+
+    .contact-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+        padding: 25px;
+    }
+
+    .contact-content .illustration {
+        width: 140px;
+    }
+
+    .contact-content .illustration svg {
+        width: 140px;
+    }
+
+    .contact-content .details {
+        width: 100%;
+    }
+
+    /* Message Form */
+
+    .message-section {
+        width: 85%;
+        padding: 25px 20px;
+    }
+
+    .message-content {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .message-illustration svg {
+        max-width: 180px;
+    }
+
+    .message-heading h2 {
+        font-size: 24px;
+    }
+
+    .contact-form {
+        width: 100%;
+    }
+}
+
+.container > footer {
+    display: block;
+    width: auto;
+    background-color: #FFFDF5;
+    border: 2px solid #F5D477;
+    border-radius: 30px;
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+    font-size: 17px;
+    color: #654321;
+    box-shadow: 0 4px 8px #E6D5A5;
+    box-sizing: border-box;
+}

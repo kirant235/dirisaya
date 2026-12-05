@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 1024">
+  <rect width="1536" height="1024" fill="#fff8d9"/>
+
+  <!-- Flowing yellow waves -->
+  <path d="M0 0 H280 C230 100 170 130 0 180Z" fill="#ffe99a"/>
+  <path d="M1536 0 H1300 C1350 120 1440 150 1536 190Z" fill="#ffeb9c"/>
+  <path d="M0 1024 V900 C150 870 190 950 300 1024Z" fill="#ffe58a"/>
+  <path d="M1536 1024 V850 C1420 890 1390 970 1280 1024Z" fill="#ffe58a"/>
+
+  <!-- Side waves -->
+  <path d="M0 260 C110 350 80 430 0 500 V260Z" fill="#fff0b5"/>
+  <path d="M1536 300 C1430 390 1480 470 1536 530Z" fill="#fff0b5"/>
+
+  <!-- Sparkles -->
+  <g fill="#f5c94d">
+    <path d="M320 80 L330 105 L355 115 L330 125 L320 150 L310 125 L285 115 L310 105Z"/>
+    <path d="M1450 300 L1460 325 L1485 335 L1460 345 L1450 370 L1440 345 L1415 335 L1440 325Z"/>
+    <path d="M120 390 L130 415 L155 425 L130 435 L120 460 L110 435 L85 425 L110 415Z"/>
+    <path d="M1380 700 L1390 725 L1415 735 L1390 745 L1380 770 L1370 745 L1345 735 L1370 725Z"/>
+    <path d="M180 800 L190 825 L215 835 L190 845 L180 870 L170 845 L145 835 L170 825Z"/>
+  </g>
+
+  <!-- Small outlined sparkles -->
+  <g fill="none" stroke="#f2ca68" stroke-width="4">
+    <path d="M220 160 L232 185 L257 197 L232 209 L220 234 L208 209 L183 197 L208 185Z"/>
+    <path d="M1350 500 L1362 525 L1387 537 L1362 549 L1350 574 L1338 549 L1313 537 L1338 525Z"/>
+  </g>
+
+  <!-- Flower function: decorative flowers -->
+  <g stroke="#d6a94b" stroke-width="4" stroke-linejoin="round">
+    <g transform="translate(80 210)">
+      <ellipse cx="0" cy="-32" rx="19" ry="30" fill="#fffdf0"/>
+      <ellipse cx="32" cy="0" rx="30" ry="19" fill="#fffdf0"/>
+      <ellipse cx="0" cy="32" rx="19" ry="30" fill="#fffdf0"/>
+      <ellipse cx="-32" cy="0" rx="30" ry="19" fill="#fffdf0"/>
+      <circle r="15" fill="#ffd95c"/>
+    </g>
+    <g transform="translate(1440 190)">
+      <ellipse cx="0" cy="-32" rx="19" ry="30" fill="#fffdf0"/>
+      <ellipse cx="32" cy="0" rx="30" ry="19" fill="#fffdf0"/>
+      <ellipse cx="0" cy="32" rx="19" ry="30" fill="#fffdf0"/>
+      <ellipse cx="-32" cy="0" rx="30" ry="19" fill="#fffdf0"/>
+      <circle r="15" fill="#ffd95c"/>
+    </g>
+    <g transform="translate(75 760)">
+      <ellipse cx="0" cy="-32" rx="19" ry="30" fill="#fffdf0"/>
+      <ellipse cx="32" cy="0" rx="30" ry="19" fill="#fffdf0"/>
+      <ellipse cx="0" cy="32" rx="19" ry="30" fill="#fffdf0"/>
+      <ellipse cx="-32" cy="0" rx="30" ry="19" fill="#fffdf0"/>
+      <circle r="15" fill="#ffd95c"/>
+    </g>
+    <g transform="translate(1440 850)">
+      <ellipse cx="0" cy="-32" rx="19" ry="30" fill="#fffdf0"/>
+      <ellipse cx="32" cy="0" rx="30" ry="19" fill="#fffdf0"/>
+      <ellipse cx="0" cy="32" rx="19" ry="30" fill="#fffdf0"/>
+      <ellipse cx="-32" cy="0" rx="30" ry="19" fill="#fffdf0"/>
+      <circle r="15" fill="#ffd95c"/>
+    </g>
+  </g>
+
+  </svg>
+
